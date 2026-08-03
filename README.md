@@ -1,21 +1,16 @@
 # Criterios de evaluación - Ética en la Psicología 2026B
 
-Sitio web estático preparado para GitHub Pages.
+Versión simplificada para GitHub Pages.
 
-## Contenido
-- Resumen institucional de los criterios de evaluación.
-- Primera evaluación: portafolio 30%, examen 30%, actividades de módulo 30% y audio 10%.
-- Segunda evaluación: portafolio 20%, examen 30%, actividades de módulo 30% y dilema ético 20%.
-- Criterios de asistencia.
-- Calculadora orientativa.
-- Documento PDF oficial insertado y descargable.
+## Importante
+Todos los archivos deben subirse directamente a la raíz del repositorio:
 
-## Publicación en GitHub Pages
-1. Crea un repositorio nuevo.
-2. Descomprime el ZIP y sube **todo su contenido** a la raíz del repositorio.
-3. Ve a `Settings > Pages`.
-4. En `Build and deployment`, selecciona `Deploy from a branch`.
-5. Elige la rama `main` y la carpeta `/(root)`.
-6. Guarda.
+- index.html
+- .nojekyll
+- README.md
+- logo_uaemex.png
+- criterios_pagina_1.png
+- criterios_pagina_2.png
+- criterios_evaluacion_2026B.pdf
 
-No cambies las carpetas `assets` ni `documentos`, porque `index.html` utiliza esas rutas.
+No subas únicamente index.html. Todos los archivos son necesarios para que se visualicen el logo, las páginas del documento y el PDF.
